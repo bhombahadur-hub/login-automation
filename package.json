@@ -1,0 +1,21 @@
+{
+  "name": "login-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhombahadur-hub/login-automation.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bhombahadur-hub/login-automation/issues"
+  },
+  "homepage": "https://github.com/bhombahadur-hub/login-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
