@@ -10,7 +10,7 @@ test.describe("Bomby's Project Automation", ()=>{
         await expect(launchPage.dashboardMessage).toBeVisible();
         await expect(launchPage.dashboardMessage).toContainText("Welcome");
         await page.waitForTimeout(2000);
-        console.log("Test complete")
+        console.log("TC001 Test complete")
     });
 
     test("TC_002 Login with invalid username", async({launchPage,page})=>{
@@ -20,7 +20,7 @@ test.describe("Bomby's Project Automation", ()=>{
         await expect(launchPage.errorMessage).toBeVisible();
         await expect(launchPage.errorMessage).toContainText("Invalid Credentials");
         await page.waitForTimeout(2000);
-        console.log("Test complete")
+        console.log("TC002 Test complete")
     });
 
     test("TC_003 Login with invalid password", async({launchPage,page})=>{
@@ -30,7 +30,7 @@ test.describe("Bomby's Project Automation", ()=>{
         await expect(launchPage.errorMessage).toBeVisible();
         await expect(launchPage.errorMessage).toContainText("Invalid Credentials");
         await page.waitForTimeout(2000);
-        console.log("Test complete")
+        console.log("TC003 Test complete")
     });
 
 
